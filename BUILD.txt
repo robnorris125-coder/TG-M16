@@ -1,0 +1,13 @@
+TENNIS GROWTH 2.0
+TG2 MIGRATION 014 ACCOUNT ONBOARDING CONNECTED USER JOURNEY
+STATUS: TEST CANDIDATE
+
+PERMANENT ROLLBACK:
+TG2 MIGRATION 013A GITHUB CORRECTED INPUT UX
+
+Customer flow:
+Welcome → Create Account / Sign In → Role → Business Basics → Priority → Workspace Ready → Tennis Growth Home
+
+TG2 014 runs in SAFE LOCAL TEST MODE until Supabase credentials and the live connection are explicitly supplied and tested.
+
+No passwords, API secrets or service-role keys are stored in this package.

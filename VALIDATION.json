@@ -1,0 +1,121 @@
+{
+  "build": "TG2 MIGRATION 014 ACCOUNT ONBOARDING CONNECTED USER JOURNEY",
+  "protected_baseline": "TG2 MIGRATION 013A GITHUB CORRECTED INPUT UX",
+  "checks": {
+    "javascript_syntax": true,
+    "relative_imports": true,
+    "entry_points_exist": true,
+    "image_references_exist": true,
+    "protected_013a_exists": true,
+    "required_routes_present": true,
+    "core_journeys_preserved": true,
+    "onboarding_architecture": true,
+    "input_ux_preserved": true,
+    "high_risk_tsc_errors_absent": true,
+    "secret_scan": true,
+    "zip_integrity": true
+  },
+  "syntax": {
+    "account-service.js": {
+      "pass": true,
+      "error": ""
+    },
+    "app.js": {
+      "pass": true,
+      "error": ""
+    },
+    "backend-config.js": {
+      "pass": true,
+      "error": ""
+    },
+    "components.js": {
+      "pass": true,
+      "error": ""
+    },
+    "config.js": {
+      "pass": true,
+      "error": ""
+    },
+    "expert.js": {
+      "pass": true,
+      "error": ""
+    },
+    "intelligence.js": {
+      "pass": true,
+      "error": ""
+    },
+    "journeys.js": {
+      "pass": true,
+      "error": ""
+    },
+    "router.js": {
+      "pass": true,
+      "error": ""
+    },
+    "store.js": {
+      "pass": true,
+      "error": ""
+    }
+  },
+  "missing_imports": [],
+  "missing_images": [],
+  "route_checks": {
+    "welcome": true,
+    "signin": true,
+    "home": true,
+    "onboarding": true,
+    "choose": true,
+    "solve": true,
+    "opportunities": true,
+    "review": true,
+    "numbers": true,
+    "profile": true,
+    "expert": true,
+    "plan": true,
+    "progress": true
+  },
+  "core_checks": {
+    "home": true,
+    "solve": true,
+    "opportunities": true,
+    "review": true,
+    "numbers": true,
+    "profile": true,
+    "expertList": true,
+    "plan": true,
+    "progress": true
+  },
+  "onboarding_checks": {
+    "welcome_screen": true,
+    "signin_screen": true,
+    "onboarding_screen": true,
+    "role_specific_copy": true,
+    "business_profile_handoff": true,
+    "account_guard": true,
+    "onboarding_guard": true,
+    "auth_shell": true,
+    "local_test_mode": true,
+    "no_password_persistence": true,
+    "supabase_schema": true,
+    "rls_enabled": true,
+    "service_role_absent": true
+  },
+  "input_checks": {
+    "type_button": true,
+    "speak_button": true,
+    "stop_speaking": true,
+    "manual_edit_stops_voice": true,
+    "cursor_selection": true,
+    "voice_response_absent": true
+  },
+  "high_risk_tsc_errors": [],
+  "secret_hits": [],
+  "known_limitations": [
+    "Supabase authentication not live",
+    "cross-device persistence not live",
+    "email verification not live",
+    "production RLS not yet executed/tested",
+    "GitHub Pages deployment not yet tested"
+  ],
+  "zip_file_count": 47
+}
